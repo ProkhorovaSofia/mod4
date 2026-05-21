@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="f72f9c7c8d8e4777b9e38a29bf4c11a7" Name="Diagram1">
+        <EntityTypeShape EntityType="demo21Model.Customer" Width="1.5" PointX="1.5" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo21Model.Manufacture" Width="1.5" PointX="3" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo21Model.Material" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo21Model.Order" Width="1.5" PointX="3.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo21Model.OrderItem" Width="1.5" PointX="6" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo21Model.Product" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo21Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo21Model.User" Width="1.5" PointX="7.75" PointY="7.5" IsExpanded="true" />
+        <AssociationConnector Association="demo21Model.FK_Order_Customer" ManuallyRouted="false" />
+        <AssociationConnector Association="demo21Model.FK_Manufacture_Material" ManuallyRouted="false" />
+        <AssociationConnector Association="demo21Model.FK_Manufacture_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="demo21Model.FK_OrderItem_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="demo21Model.FK_OrderItem_Product" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
